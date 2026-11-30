@@ -1,0 +1,108 @@
+---
+const servicios = [
+  {
+    titulo: "Soldadura Industrial",
+    etiqueta: "OBRA PESADA",
+    img: "/img/soldadura-industrial.webp",
+    destacado: false,
+    descripcion: "Fabricación y montaje de estructuras metálicas para obras civiles, constructoras y proyectos de gran escala."
+  },
+  {
+    titulo: "Fabricación a Medida",
+    etiqueta: "EDIFICACIÓN",
+    img: "/img/diseno-personalizado.webp",
+    destacado: true,
+    descripcion: "Portones eléctricos, puertas técnicas según plano, escaleras de seguridad, soportes y bandejas portacables."
+  },
+  {
+    titulo: "Soldadura MIG / MAG",
+    etiqueta: "PRODUCCIÓN",
+    img: "/img/soldadura-mig.webp",
+    destacado: false,
+    descripcion: "Cordones uniformes y alta resistencia para fabricación continua de portones, puertas y perfiles estructurales."
+  },
+  {
+    titulo: "Soldadura TIG",
+    etiqueta: "ALTA PRECISIÓN",
+    img: "/img/soldadura-tig.webp",
+    destacado: false,
+    descripcion: "Uniones de alta precisión y acabados limpios en acero inoxidable, aluminio y materiales de espesor delicado."
+  },
+  {
+    titulo: "Soldadura Arco Manual",
+    etiqueta: "EN TERRENO",
+    img: "/img/trabajo-real-3.webp",
+    destacado: false,
+    descripcion: "Soldadura estructural todo terreno para montaje de vigas en altura, refuerzos de obra y alta exigencia mecánica."
+  },
+  {
+    titulo: "Reparaciones y Mantenimiento",
+    etiqueta: "SERVICIO RÁPIDO",
+    img: "/img/reparaciones.webp",
+    destacado: false,
+    descripcion: "Recuperación, refuerzo y mantenimiento de estructuras metálicas, accesos industriales y piezas sometidas a desgaste."
+  }
+];
+---
+
+<section id="servicios" class="py-24 relative border-t border-white/[0.07]">
+  <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+    <!-- Encabezado Centrado Estilo Maqueta -->
+    <div class="text-center max-w-2xl mx-auto mb-14">
+      <p class="text-brand-yellow font-heading font-bold text-xs uppercase tracking-[0.2em]">
+        ESPECIALIDADES &bull; ALTA CALIDAD
+      </p>
+      <h2 class="font-display font-black uppercase text-4xl sm:text-5xl text-white tracking-tight mt-2 leading-none">
+        NUESTROS SERVICIOS ESPECIALIZADOS
+      </h2>
+    </div>
+
+    <!-- Grid de 3 Columnas con Tarjetas Iluminadas -->
+    <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+      {servicios.map((item) => (
+        <article class={`card-industrial ${item.destacado ? 'card-industrial-glow' : ''} rounded-2xl p-3.5 flex flex-col justify-between group`}>
+          <div>
+            <!-- Imagen con Píldora Superior -->
+            <div class="relative h-48 rounded-xl overflow-hidden bg-black">
+              <img
+                src={item.img}
+                alt={item.titulo}
+                width="640"
+                height="420"
+                loading="lazy"
+                class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
+              />
+              <div class="absolute inset-0 bg-gradient-to-t from-black/70 via-transparent to-black/30"></div>
+              <span class="absolute top-3 left-3 px-3 py-1 rounded-full bg-black/75 backdrop-blur-sm border border-white/20 text-[10px] font-heading font-bold uppercase tracking-wider text-gray-200">
+                {item.etiqueta}
+              </span>
+            </div>
+
+            <!-- Texto -->
+            <div class="px-2 pt-5 pb-3">
+              <h3 class="font-heading font-extrabold text-lg text-white group-hover:text-brand-yellow transition-colors">
+                {item.titulo}
+              </h3>
+              <p class="text-gray-400 text-xs sm:text-sm leading-relaxed mt-2">
+                {item.descripcion}
+              </p>
+            </div>
+          </div>
+
+          <!-- Botón Consultar -->
+          <div class="px-2 pb-2 pt-2">
+            <a
+              href={`https://wa.me/56956238369?text=${encodeURIComponent(`Hola don José, me gustaría consultar por el servicio de ${item.titulo}.`)}`}
+              target="_blank"
+              rel="noopener noreferrer"
+              class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-white/[0.04] group-hover:bg-brand-yellow text-gray-200 group-hover:text-brand-dark border border-white/10 group-hover:border-brand-yellow font-heading font-bold text-xs uppercase tracking-wider transition-all"
+            >
+              <span>CONSULTAR</span>
+              <span>&rarr;</span>
+            </a>
+          </div>
+        </article>
+      ))}
+    </div>
+  </div>
+</section>

@@ -1,0 +1,160 @@
+---
+interface Props {
+  title?: string;
+  description?: string;
+}
+
+const {
+  title = "Full Metales MB SPA | Soldadura y Estructuras Metálicas",
+  description = "Más de 30 años de oficio en soldadura industrial (MIG, TIG, Arco Manual), fabricación e instalación de estructuras metálicas, portones, puertas técnicas y montaje en obras."
+} = Astro.props;
+
+const siteBase = Astro.site || "https://fullmetalesmb.pages.dev";
+const canonicalURL = new URL(Astro.url.pathname, siteBase).toString();
+const ogImageURL = new URL("/img/poster-presentacion.webp", siteBase).toString();
+
+const schemaData = {
+  "@context": "https://schema.org",
+  "@type": "HomeAndConstructionBusiness",
+  "name": "Sociedad Full Metales MB SPA",
+  "alternateName": "FullMetales MB SPA",
+  "description": description,
+  "image": ogImageURL,
+  "founder": {
+    "@type": "Person",
+    "name": "José Marcelo Macaya Díaz",
+    "jobTitle": "Maestro Soldador y Fundador"
+  },
+  "telephone": "+56956238369",
+  "email": "fullmetalestructuras@gmail.com",
+  "url": canonicalURL,
+  "sameAs": [
+    "https://www.linkedin.com/in/jose-marcelo-macaya-diaz-580977344/"
+  ],
+  "areaServed": {
+    "@type": "Country",
+    "name": "Chile"
+  }
+};
+---
+
+<!DOCTYPE html>
+<html lang="es" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content={description} />
+  <meta name="author" content="José Marcelo Macaya Díaz - Sociedad Full Metales MB SPA" />
+  <meta name="robots" content="index, follow" />
+  <meta name="theme-color" content="#0B0C0E" />
+  <link rel="canonical" href={canonicalURL} />
+
+  <!-- Open Graph (URLs absolutas para WhatsApp, LinkedIn y Meta) -->
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="Sociedad Full Metales MB SPA" />
+  <meta property="og:title" content={title} />
+  <meta property="og:description" content={description} />
+  <meta property="og:url" content={canonicalURL} />
+  <meta property="og:image" content={ogImageURL} />
+  <meta property="og:image:width" content="1280" />
+  <meta property="og:image:height" content="720" />
+  <meta property="og:locale" content="es_CL" />
+
+  <!-- Twitter / X Cards -->
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content={title} />
+  <meta name="twitter:description" content={description} />
+  <meta name="twitter:image" content={ogImageURL} />
+
+  <title>{title}</title>
+  <link rel="icon" type="image/jpeg" href="/img/logo.jpg" />
+
+  <!-- Google Fonts: Barlow Condensed (titulares industriales), Montserrat e Inter -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@700;800;900&family=Inter:wght@400;500;600;700&family=Montserrat:wght@700;800&display=swap" rel="stylesheet" />
+
+  <script type="application/ld+json" set:html={JSON.stringify(schemaData)} />
+</head>
+<body class="bg-brand-dark text-gray-100 font-sans antialiased selection:bg-brand-yellow selection:text-brand-dark overflow-x-hidden relative">
+  <!-- Grilla técnica lateral decorativa estilo plano industrial -->
+  <div class="fixed inset-y-0 left-0 w-16 sm:w-28 bg-blueprint-grid opacity-30 pointer-events-none z-0 mask-edge-left"></div>
+  <div class="fixed inset-y-0 right-0 w-16 sm:w-28 bg-blueprint-grid opacity-30 pointer-events-none z-0 mask-edge-right"></div>
+
+  <div class="relative z-10">
+    <slot />
+  </div>
+
+  <style is:global>
+    @tailwind base;
+    @tailwind components;
+    @tailwind utilities;
+
+    .bg-blueprint-grid {
+      background-size: 24px 24px;
+      background-image:
+        linear-gradient(to right, rgba(245, 184, 0, 0.14) 1px, transparent 1px),
+        linear-gradient(to bottom, rgba(245, 184, 0, 0.14) 1px, transparent 1px);
+    }
+
+    .mask-edge-left {
+      mask-image: linear-gradient(to right, rgba(0,0,0,1), transparent);
+      -webkit-mask-image: linear-gradient(to right, rgba(0,0,0,1), transparent);
+    }
+
+    .mask-edge-right {
+      mask-image: linear-gradient(to left, rgba(0,0,0,1), transparent);
+      -webkit-mask-image: linear-gradient(to left, rgba(0,0,0,1), transparent);
+    }
+
+    /* Tarjeta con brillo ámbar/acero sutil como en la maqueta */
+    .card-industrial {
+      background: linear-gradient(180deg, rgba(23, 26, 33, 0.95) 0%, rgba(15, 17, 22, 0.98) 100%);
+      border: 1px solid rgba(255, 255, 255, 0.09);
+      box-shadow: 0 10px 30px -10px rgba(0, 0, 0, 0.7);
+      transition: all 0.3s ease;
+    }
+
+    .card-industrial:hover,
+    .card-industrial-glow {
+      border-color: rgba(245, 184, 0, 0.45);
+      box-shadow:
+        0 0 28px -6px rgba(245, 184, 0, 0.22),
+        0 12px 32px -10px rgba(0, 0, 0, 0.8);
+    }
+
+    /* Marco multimedia con resplandor cálido */
+    .hero-media-glow {
+      box-shadow:
+        0 0 55px -10px rgba(245, 184, 0, 0.28),
+        0 0 20px -5px rgba(255, 120, 0, 0.2);
+    }
+
+    /* Partículas/chispas decorativas en CSS */
+    .spark {
+      position: absolute;
+      width: 6px;
+      height: 2px;
+      border-radius: 999px;
+      background: linear-gradient(90deg, #FFF3B0, #F5B800, #FF5500);
+      box-shadow: 0 0 8px 1px rgba(245, 184, 0, 0.8);
+      pointer-events: none;
+    }
+
+    ::-webkit-scrollbar {
+      width: 10px;
+    }
+    ::-webkit-scrollbar-track {
+      background: #0B0C0E;
+    }
+    ::-webkit-scrollbar-thumb {
+      background: #1C1F26;
+      border-radius: 5px;
+      border: 2px solid #0B0C0E;
+    }
+    ::-webkit-scrollbar-thumb:hover {
+      background: #F5B800;
+    }
+  </style>
+</body>
+</html>

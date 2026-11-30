@@ -1,0 +1,119 @@
+---
+const navItems = [
+  { label: "Servicios", href: "#servicios" },
+  { label: "Trabajos", href: "#proyectos" },
+  { label: "Nosotros", href: "#nosotros" },
+  { label: "Contacto", href: "#contacto" },
+];
+---
+
+<header class="fixed top-0 left-0 right-0 z-50 bg-[#0B0C0E]/90 backdrop-blur-md border-b border-white/[0.07]">
+  <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+    <div class="flex items-center justify-between h-20">
+      <!-- Marca -->
+      <a href="#inicio" class="flex items-center gap-2.5 sm:gap-3.5 group focus:outline-none min-w-0">
+        <div class="w-10 h-10 sm:w-11 sm:h-11 rounded-xl bg-white p-1 flex items-center justify-center shadow-md shrink-0">
+          <img
+            src="/img/logo.jpg"
+            alt="Logo Full Metales MB SPA"
+            width="44"
+            height="44"
+            class="w-full h-full object-contain"
+          />
+        </div>
+        <div class="flex flex-col truncate">
+          <span class="font-heading font-extrabold text-sm sm:text-lg tracking-wider text-white uppercase leading-none truncate">
+            FULL METALES <span class="text-brand-yellow">MB</span>
+          </span>
+          <span class="text-[9px] sm:text-[11px] text-gray-400 tracking-[0.14em] sm:tracking-[0.18em] uppercase mt-1 truncate">
+            SOLDADURA &amp; ESTRUCTURAS
+          </span>
+        </div>
+      </a>
+
+      <!-- Navegación Desktop Centrada -->
+      <nav class="hidden md:flex items-center gap-8" aria-label="Navegación principal">
+        {navItems.map((item) => (
+          <a
+            href={item.href}
+            class="text-sm font-medium text-gray-300 hover:text-brand-yellow transition-colors"
+          >
+            {item.label}
+          </a>
+        ))}
+      </nav>
+
+      <!-- Botón COTIZAR -->
+      <div class="hidden md:flex items-center">
+        <a
+          href="https://wa.me/56956238369?text=Hola%20don%20Jos%C3%A9%2C%20vi%20su%20p%C3%A1gina%20web%20Full%20Metales%20MB%20SPA%20y%20me%20gustar%C3%ADa%20cotizar%20un%20trabajo."
+          target="_blank"
+          rel="noopener noreferrer"
+          class="inline-flex items-center gap-2 bg-brand-yellow hover:bg-brand-amber text-brand-dark font-heading font-extrabold text-xs uppercase tracking-wider px-5 py-2.5 rounded-lg shadow-lg shadow-brand-yellow/15 transition-all transform hover:-translate-y-0.5"
+        >
+          <span>COTIZAR</span>
+          <span>&rarr;</span>
+        </a>
+      </div>
+
+      <!-- Botón Menú Móvil -->
+      <button
+        id="mobile-menu-btn"
+        type="button"
+        class="md:hidden p-2 text-gray-300 hover:text-brand-yellow focus:outline-none"
+        aria-label="Abrir menú"
+        aria-expanded="false"
+      >
+        <svg id="icon-open" class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+          <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M4 7h16M4 12h16M4 17h16" />
+        </svg>
+        <svg id="icon-close" class="w-6 h-6 hidden" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+          <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M6 18L18 6M6 6l12 12" />
+        </svg>
+      </button>
+    </div>
+  </div>
+
+  <!-- Menú Móvil -->
+  <div id="mobile-menu" class="hidden md:hidden bg-[#13151A] border-b border-white/10 px-6 py-6 space-y-4">
+    {navItems.map((item) => (
+      <a
+        href={item.href}
+        class="mobile-nav-link block text-base font-medium text-gray-200 hover:text-brand-yellow transition"
+      >
+        {item.label}
+      </a>
+    ))}
+    <div class="pt-4 border-t border-white/10">
+      <a
+        href="https://wa.me/56956238369?text=Hola%20don%20Jos%C3%A9%2C%20vi%20su%20p%C3%A1gina%20web%20Full%20Metales%20MB%20SPA%20y%20me%20gustar%C3%ADa%20cotizar%20un%20trabajo."
+        target="_blank"
+        rel="noopener noreferrer"
+        class="block w-full text-center bg-brand-yellow text-brand-dark font-heading font-extrabold text-xs uppercase tracking-wider py-3 rounded-lg"
+      >
+        COTIZAR POR WHATSAPP &rarr;
+      </a>
+    </div>
+  </div>
+</header>
+
+<script>
+  const btn = document.getElementById('mobile-menu-btn');
+  const menu = document.getElementById('mobile-menu');
+  const iconOpen = document.getElementById('icon-open');
+  const iconClose = document.getElementById('icon-close');
+  const links = document.querySelectorAll('.mobile-nav-link');
+
+  btn?.addEventListener('click', () => {
+    const isHidden = menu?.classList.contains('hidden');
+    menu?.classList.toggle('hidden', !isHidden);
+    iconOpen?.classList.toggle('hidden', isHidden);
+    iconClose?.classList.toggle('hidden', !isHidden);
+  });
+
+  links.forEach(link => link.addEventListener('click', () => {
+    menu?.classList.add('hidden');
+    iconOpen?.classList.remove('hidden');
+    iconClose?.classList.add('hidden');
+  }));
+</script>

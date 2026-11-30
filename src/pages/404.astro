@@ -1,0 +1,48 @@
+---
+import Layout from '../layouts/Layout.astro';
+import Navbar from '../components/Navbar.astro';
+import Footer from '../components/Footer.astro';
+---
+
+<Layout
+  title="Página no encontrada (404) | Full Metales MB SPA"
+  description="La página que buscas no existe o fue movida. Vuelve al inicio de Sociedad Full Metales MB SPA."
+>
+  <Navbar />
+  <main class="min-h-[80vh] flex items-center justify-center pt-24 pb-16 px-4">
+    <div class="card-industrial card-industrial-glow rounded-2xl max-w-lg w-full p-8 sm:p-10 text-center space-y-5">
+      <div
+        style="font-family: 'Barlow Condensed', Montserrat, sans-serif;"
+        class="font-black text-7xl sm:text-8xl text-brand-yellow leading-none"
+      >
+        404
+      </div>
+      <h1
+        style="font-family: 'Barlow Condensed', Montserrat, sans-serif;"
+        class="font-black uppercase text-3xl sm:text-4xl text-white tracking-tight"
+      >
+        PÁGINA NO ENCONTRADA
+      </h1>
+      <p class="text-gray-400 text-sm sm:text-base leading-relaxed">
+        El enlace que ingresaste no existe o cambió de ubicación. Puedes regresar a la portada principal o comunicarte directamente con don José Marcelo.
+      </p>
+      <div class="pt-3 flex flex-col sm:flex-row items-center justify-center gap-3.5">
+        <a
+          href="/"
+          class="w-full sm:w-auto inline-flex items-center justify-center gap-2 bg-brand-yellow hover:bg-brand-amber text-brand-dark font-heading font-extrabold text-xs uppercase tracking-wider px-6 py-3.5 rounded-xl transition-all"
+        >
+          <span>&larr; Volver al Inicio</span>
+        </a>
+        <a
+          href="https://wa.me/56956238369?text=Hola%20don%20Jos%C3%A9%2C%20vengo%20de%20su%20p%C3%A1gina%20web%20Full%20Metales%20MB%20SPA%20y%20me%20gustar%C3%ADa%20cotizar%20un%20trabajo."
+          target="_blank"
+          rel="noopener noreferrer"
+          class="w-full sm:w-auto inline-flex items-center justify-center gap-2 bg-[#14161B] hover:bg-white/10 text-gray-200 border border-white/15 font-heading font-bold text-xs uppercase tracking-wider px-6 py-3.5 rounded-xl transition-all"
+        >
+          <span>Contactar por WhatsApp</span>
+        </a>
+      </div>
+    </div>
+  </main>
+  <Footer />
+</Layout>

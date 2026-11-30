@@ -1,0 +1,266 @@
+---
+---
+
+<section id="inicio" class="relative pt-28 pb-20 lg:pt-36 lg:pb-24 overflow-hidden">
+  <!-- Resplandor ambiental cálido tipo fragua/soldadura -->
+  <div class="absolute top-24 right-1/4 w-[420px] h-[320px] bg-brand-yellow/10 rounded-full blur-[120px] pointer-events-none"></div>
+  <div class="absolute bottom-10 left-10 w-[260px] h-[260px] bg-orange-500/10 rounded-full blur-[100px] pointer-events-none"></div>
+
+  <!-- Chispas decorativas sutiles -->
+  <span class="spark top-28 right-[42%] rotate-[-25deg] opacity-80"></span>
+  <span class="spark top-44 right-[48%] rotate-[15deg] opacity-60"></span>
+  <span class="spark bottom-24 left-[45%] rotate-[-35deg] opacity-70"></span>
+  <span class="spark bottom-16 right-[12%] rotate-[30deg] opacity-75"></span>
+
+  <!-- Icono lineal decorativo izquierdo (Torcha de soldadura) -->
+  <div class="hidden xl:block absolute left-8 bottom-16 text-brand-yellow/35 pointer-events-none">
+    <svg class="w-16 h-16" viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="1.5">
+      <path d="M14 48L28 34L36 42L22 56H14V48Z" stroke-linecap="round" stroke-linejoin="round"/>
+      <path d="M32 30L44 18C47 15 51 15 54 18L48 24" stroke-linecap="round"/>
+      <path d="M48 14L54 8M52 20L58 18M44 10L46 4" stroke-linecap="round"/>
+      <path d="M8 58H38" stroke-linecap="round"/>
+    </svg>
+  </div>
+
+  <!-- Icono lineal decorativo derecho (Estructura metálica) -->
+  <div class="hidden xl:block absolute right-8 top-1/2 -translate-y-1/2 text-brand-yellow/35 pointer-events-none">
+    <svg class="w-16 h-16" viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="1.5">
+      <rect x="12" y="14" width="40" height="40" />
+      <line x1="12" y1="28" x2="52" y2="28" />
+      <line x1="12" y1="14" x2="52" y2="28" />
+      <line x1="52" y1="14" x2="12" y2="28" />
+      <line x1="26" y1="28" x2="26" y2="54" />
+      <line x1="38" y1="28" x2="38" y2="54" />
+      <line x1="8" y1="54" x2="56" y2="54" />
+    </svg>
+  </div>
+
+  <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+    <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-8 items-center">
+      <!-- Columna Izquierda: Titular + Sello 30+ Años (7 cols) -->
+      <div class="lg:col-span-7 relative">
+        <!-- Sello Dorado Vectorial Curvo 30+ Años (Visible en móvil y escritorio sin recortes) -->
+        <div
+          class="flex sm:absolute sm:-top-3 sm:right-0 lg:right-2 z-20 select-none mb-3 sm:mb-0"
+          aria-label="Sello Maestro Soldador 30+ Años Garantía"
+        >
+          <div class="w-20 h-20 sm:w-28 sm:h-28 lg:w-32 lg:h-32 flex items-center justify-center">
+            <svg viewBox="0 0 140 140" class="w-full h-full drop-shadow-[0_8px_20px_rgba(245,184,0,0.35)]">
+              <defs>
+                <linearGradient id="heroGoldGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+                  <stop offset="0%" stop-color="#FFF3A8" />
+                  <stop offset="45%" stop-color="#F5B800" />
+                  <stop offset="100%" stop-color="#B87F00" />
+                </linearGradient>
+                <radialGradient id="heroGoldCenter" cx="50%" cy="45%" r="55%">
+                  <stop offset="0%" stop-color="#FFE875" />
+                  <stop offset="70%" stop-color="#E5A600" />
+                  <stop offset="100%" stop-color="#B37B00" />
+                </radialGradient>
+                <!-- Arco superior para MAESTRO SOLDADOR -->
+                <path id="heroTopArc" d="M 27,70 A 43,43 0 1,1 113,70" />
+                <!-- Arco inferior para GARANTÍA -->
+                <path id="heroBottomArc" d="M 24,73 A 46,46 0 0,0 116,73" />
+              </defs>
+
+              <!-- Borde dentado exterior -->
+              <polygon
+                fill="url(#heroGoldGrad)"
+                points="70,3 78,10 88,5 94,14 105,12 108,22 119,23 119,34 130,39 127,49 136,56 130,65 137,75 129,83 134,93 124,99 126,110 115,113 114,124 104,125 99,134 89,132 82,139 72,134 64,139 56,132 45,134 41,125 30,124 29,113 18,110 20,99 10,93 15,83 7,75 14,65 8,56 17,49 14,39 25,34 25,23 36,22 39,12 50,14 56,5 64,10"
+              />
+
+              <!-- Círculos concéntricos del sello -->
+              <circle cx="70" cy="70" r="57" fill="url(#heroGoldCenter)" stroke="#4A3200" stroke-width="1.2" />
+              <circle cx="70" cy="70" r="53" fill="none" stroke="#2B1C00" stroke-width="1.2" stroke-dasharray="3,2" />
+              <circle cx="70" cy="70" r="33" fill="none" stroke="#4A3200" stroke-width="1" opacity="0.6" />
+
+              <!-- Texto curvo superior: MAESTRO SOLDADOR -->
+              <text fill="#1F1400" font-family="Montserrat, sans-serif" font-weight="800" font-size="8.2" letter-spacing="1.2">
+                <textPath href="#heroTopArc" startOffset="50%" text-anchor="middle">
+                  MAESTRO SOLDADOR
+                </textPath>
+              </text>
+
+              <!-- Número central 30+ AÑOS -->
+              <text x="70" y="69" text-anchor="middle" fill="#140D00" font-family="'Barlow Condensed', Montserrat, sans-serif" font-weight="900" font-size="33">
+                30+
+              </text>
+              <text x="70" y="83" text-anchor="middle" fill="#1F1400" font-family="Montserrat, sans-serif" font-weight="800" font-size="9.5" letter-spacing="1.8">
+                AÑOS
+              </text>
+
+              <!-- Texto curvo inferior: ★ GARANTÍA ★ -->
+              <text fill="#1F1400" font-family="Montserrat, sans-serif" font-weight="800" font-size="8.5" letter-spacing="1.6">
+                <textPath href="#heroBottomArc" startOffset="50%" text-anchor="middle">
+                  ★ GARANTÍA ★
+                </textPath>
+              </text>
+            </svg>
+          </div>
+        </div>
+
+        <!-- Eyebrow -->
+        <p class="text-brand-yellow font-heading font-bold text-xs sm:text-[13px] uppercase tracking-[0.14em] sm:pr-32">
+          JOSÉ MARCELO MACAYA DÍAZ &bull; MÁS DE 30 AÑOS DE OFICIO
+        </p>
+
+        <!-- Titular Condensado en 2 líneas en desktop y adaptable en móvil -->
+        <h1
+          style="font-family: 'Barlow Condensed', Montserrat, sans-serif;"
+          class="mt-3 font-black uppercase text-[2.35rem] sm:text-5xl lg:text-[3.4rem] xl:text-[3.85rem] text-white tracking-tight leading-[0.98]"
+        >
+          <span class="block sm:pr-28">SOLDADURA PROFESIONAL</span>
+          <span class="block">Y ESTRUCTURAS METÁLICAS</span>
+        </h1>
+
+        <p class="mt-5 text-gray-300 text-sm sm:text-lg leading-relaxed max-w-xl">
+          Más de tres décadas fabricando e instalando soluciones en acero para constructoras, empresas y particulares con máxima precisión, seguridad y durabilidad.
+        </p>
+
+        <!-- Botones de Acción -->
+        <div class="mt-7 flex flex-col sm:flex-row items-stretch sm:items-center gap-3.5 sm:gap-4">
+          <a
+            href="#contacto"
+            class="inline-flex items-center justify-center gap-2.5 bg-brand-yellow hover:bg-brand-amber text-brand-dark font-heading font-extrabold text-sm px-7 py-3.5 rounded-xl shadow-lg shadow-brand-yellow/20 transition-all transform hover:-translate-y-0.5 text-center"
+          >
+            <span>Solicitar cotización</span>
+            <span>&rarr;</span>
+          </a>
+          <a
+            href="#proyectos"
+            class="inline-flex items-center justify-center text-sm font-semibold text-gray-200 hover:text-brand-yellow bg-[#14161B] hover:bg-[#1A1D24] px-7 py-3.5 rounded-xl border border-white/15 hover:border-brand-yellow/40 transition-all text-center"
+          >
+            Ver trabajos
+          </a>
+        </div>
+      </div>
+
+      <!-- Columna Derecha: Marco Iluminado con Chispas + Conmutador Video Real (5 cols) -->
+      <div class="lg:col-span-5">
+        <div class="relative rounded-2xl p-[2px] bg-gradient-to-br from-brand-yellow/70 via-amber-500/30 to-white/10 hero-media-glow">
+          <div class="relative rounded-[14px] overflow-hidden bg-black aspect-[16/10]">
+            <!-- Vista Imagen Impacto con Chispas Reales -->
+            <div id="hero-cover-view" class="relative w-full h-full">
+              <img
+                src="/img/poster-presentacion.webp"
+                alt="Soldador profesional trabajando con chispas - Sociedad Full Metales MB SPA"
+                width="1280"
+                height="720"
+                class="w-full h-full object-cover"
+              />
+              <div class="absolute inset-0 bg-gradient-to-t from-black/80 via-black/20 to-transparent"></div>
+
+              <!-- Overlay 30+ Años de oficio como en la Imagen 1 -->
+              <div class="absolute bottom-5 left-5">
+                <div
+                  style="font-family: 'Barlow Condensed', Montserrat, sans-serif;"
+                  class="font-black text-5xl sm:text-6xl text-brand-yellow leading-none drop-shadow"
+                >
+                  30+
+                </div>
+                <div class="text-white font-heading font-bold text-xs sm:text-sm tracking-wide mt-0.5">
+                  Años de oficio
+                </div>
+              </div>
+
+              <!-- Botón para reproducir el video de presentación real -->
+              <button
+                id="play-hero-video-btn"
+                type="button"
+                class="absolute bottom-5 right-5 inline-flex items-center gap-2 px-4 py-2 rounded-xl bg-black/80 hover:bg-brand-yellow text-white hover:text-brand-dark border border-white/20 hover:border-brand-yellow font-heading font-bold text-xs transition-all shadow-lg"
+              >
+                <svg class="w-4 h-4 fill-current" viewBox="0 0 20 20">
+                  <path d="M6.3 2.841A1.5 1.5 0 004 4.11V15.89a1.5 1.5 0 002.3 1.269l9.344-5.89a1.5 1.5 0 000-2.538L6.3 2.84z" />
+                </svg>
+                <span>Ver video</span>
+              </button>
+            </div>
+
+            <!-- Vista Video Reproducible -->
+            <div id="hero-video-view" class="hidden relative w-full h-full bg-black">
+              <video
+                id="hero-main-video"
+                src="/videos/presentacion.mp4"
+                poster="/img/poster-presentacion.webp"
+                controls
+                playsinline
+                preload="metadata"
+                class="w-full h-full object-cover"
+              ></video>
+              <button
+                id="close-hero-video-btn"
+                type="button"
+                class="absolute top-3 right-3 px-3 py-1 rounded-lg bg-black/80 text-xs text-gray-200 hover:text-brand-yellow border border-white/15"
+              >
+                Volver a portada
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Tarjetas Bento de Resumen Industrial -->
+    <div class="mt-14 sm:mt-16 grid grid-cols-2 lg:grid-cols-4 gap-3 sm:gap-4">
+      <div class="card-industrial rounded-xl p-4 sm:p-5 flex items-center justify-between gap-2">
+        <div class="min-w-0">
+          <div style="font-family: 'Barlow Condensed', Montserrat, sans-serif;" class="font-black text-3xl sm:text-4xl text-brand-yellow leading-none">30+</div>
+          <div class="text-gray-300 text-xs sm:text-sm font-semibold mt-1">Años de oficio real</div>
+        </div>
+        <svg class="hidden sm:block w-8 h-8 text-brand-yellow/40 shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+          <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z" />
+        </svg>
+      </div>
+
+      <div class="card-industrial rounded-xl p-4 sm:p-5 flex items-center justify-between gap-2">
+        <div class="min-w-0">
+          <div style="font-family: 'Barlow Condensed', Montserrat, sans-serif;" class="font-black text-xl sm:text-3xl text-white leading-none uppercase">MIG &bull; TIG &bull; ARCO</div>
+          <div class="text-gray-400 text-xs sm:text-sm font-medium mt-1">Dominio técnico completo</div>
+        </div>
+        <svg class="hidden sm:block w-8 h-8 text-brand-yellow/40 shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+          <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M13 10V3L4 14h7v7l9-11h-7z" />
+        </svg>
+      </div>
+
+      <div class="card-industrial rounded-xl p-4 sm:p-5 flex items-center justify-between gap-2">
+        <div class="min-w-0">
+          <div style="font-family: 'Barlow Condensed', Montserrat, sans-serif;" class="font-black text-xl sm:text-3xl text-white leading-none uppercase">OBRAS <span class="text-brand-yellow">&amp;</span> B2B</div>
+          <div class="text-gray-400 text-xs sm:text-sm font-medium mt-1">Constructoras y empresas</div>
+        </div>
+        <svg class="hidden sm:block w-8 h-8 text-brand-yellow/40 shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+          <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M19 21V5a2 2 0 00-2-2H7a2 2 0 00-2 2v16m14 0h2m-2 0h-5m-9 0H3m2 0h5M9 7h1m-1 4h1m4-4h1m-1 4h1m-5 10v-5a1 1 0 011-1h2a1 1 0 011 1v5m-4 0h4" />
+        </svg>
+      </div>
+
+      <div class="card-industrial rounded-xl p-4 sm:p-5 flex items-center justify-between gap-2">
+        <div class="min-w-0">
+          <div style="font-family: 'Barlow Condensed', Montserrat, sans-serif;" class="font-black text-xl sm:text-3xl text-brand-yellow leading-none uppercase">A MEDIDA</div>
+          <div class="text-gray-300 text-xs sm:text-sm font-semibold mt-1">Taller e instalación en obra</div>
+        </div>
+        <svg class="hidden sm:block w-8 h-8 text-brand-yellow/40 shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+          <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M11 4a2 2 0 114 0v1a1 1 0 001 1h3a1 1 0 011 1v3a1 1 0 01-1 1h-1a2 2 0 100 4h1a1 1 0 011 1v3a1 1 0 01-1 1h-3a1 1 0 01-1-1v-1a2 2 0 10-4 0v1a1 1 0 01-1 1H7a1 1 0 01-1-1v-3a1 1 0 00-1-1H4a2 2 0 110-4h1a1 1 0 001-1V7a1 1 0 011-1h3a1 1 0 001-1V4z" />
+        </svg>
+      </div>
+    </div>
+  </div>
+</section>
+
+<script>
+  const playBtn = document.getElementById('play-hero-video-btn');
+  const closeBtn = document.getElementById('close-hero-video-btn');
+  const coverView = document.getElementById('hero-cover-view');
+  const videoView = document.getElementById('hero-video-view');
+  const videoEl = document.getElementById('hero-main-video') as HTMLVideoElement | null;
+
+  playBtn?.addEventListener('click', () => {
+    coverView?.classList.add('hidden');
+    videoView?.classList.remove('hidden');
+    videoEl?.play();
+  });
+
+  closeBtn?.addEventListener('click', () => {
+    videoEl?.pause();
+    videoView?.classList.add('hidden');
+    coverView?.classList.remove('hidden');
+  });
+</script>

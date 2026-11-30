@@ -1,0 +1,150 @@
+---
+---
+
+<section id="nosotros" class="py-24 relative border-t border-white/[0.07]">
+  <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+    <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
+      <!-- Columna Izquierda: Foto en Obra + Sello 30+ Años + Tarjeta Fundador (5 cols) -->
+      <div class="lg:col-span-5">
+        <div class="relative mx-auto max-w-md lg:max-w-none">
+          <!-- Foto real de don José soldando en altura -->
+          <div class="aspect-[4/5] rounded-2xl overflow-hidden border border-white/15 bg-black shadow-2xl">
+            <img
+              src="/img/trabajo-real-1.webp"
+              alt="Don José Marcelo Macaya Díaz soldando viga estructural en altura"
+              width="960"
+              height="1280"
+              loading="lazy"
+              class="w-full h-full object-cover"
+            />
+          </div>
+
+          <!-- Sello Dorado Curvo 30+ Años en la esquina superior derecha -->
+          <div class="absolute -top-4 right-2 sm:-top-5 sm:-right-4 w-24 h-24 sm:w-32 sm:h-32 select-none">
+            <svg viewBox="0 0 140 140" class="w-full h-full drop-shadow-[0_8px_20px_rgba(0,0,0,0.75)]">
+              <defs>
+                <linearGradient id="nosGoldGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+                  <stop offset="0%" stop-color="#FFF3A8" />
+                  <stop offset="45%" stop-color="#F5B800" />
+                  <stop offset="100%" stop-color="#B87F00" />
+                </linearGradient>
+                <radialGradient id="nosGoldCenter" cx="50%" cy="45%" r="55%">
+                  <stop offset="0%" stop-color="#FFE875" />
+                  <stop offset="70%" stop-color="#E5A600" />
+                  <stop offset="100%" stop-color="#B37B00" />
+                </radialGradient>
+                <path id="nosTopArc" d="M 27,70 A 43,43 0 1,1 113,70" />
+                <path id="nosBottomArc" d="M 24,73 A 46,46 0 0,0 116,73" />
+              </defs>
+
+              <polygon
+                fill="url(#nosGoldGrad)"
+                points="70,3 78,10 88,5 94,14 105,12 108,22 119,23 119,34 130,39 127,49 136,56 130,65 137,75 129,83 134,93 124,99 126,110 115,113 114,124 104,125 99,134 89,132 82,139 72,134 64,139 56,132 45,134 41,125 30,124 29,113 18,110 20,99 10,93 15,83 7,75 14,65 8,56 17,49 14,39 25,34 25,23 36,22 39,12 50,14 56,5 64,10"
+              />
+              <circle cx="70" cy="70" r="57" fill="url(#nosGoldCenter)" stroke="#4A3200" stroke-width="1.2" />
+              <circle cx="70" cy="70" r="53" fill="none" stroke="#2B1C00" stroke-width="1.2" stroke-dasharray="3,2" />
+              <circle cx="70" cy="70" r="33" fill="none" stroke="#4A3200" stroke-width="1" opacity="0.6" />
+
+              <text fill="#1F1400" font-family="Montserrat, sans-serif" font-weight="800" font-size="8.2" letter-spacing="1.2">
+                <textPath href="#nosTopArc" startOffset="50%" text-anchor="middle">
+                  MAESTRO SOLDADOR
+                </textPath>
+              </text>
+
+              <text x="70" y="69" text-anchor="middle" fill="#140D00" font-family="'Barlow Condensed', Montserrat, sans-serif" font-weight="900" font-size="33">
+                30+
+              </text>
+              <text x="70" y="83" text-anchor="middle" fill="#1F1400" font-family="Montserrat, sans-serif" font-weight="800" font-size="9.5" letter-spacing="1.8">
+                AÑOS
+              </text>
+
+              <text fill="#1F1400" font-family="Montserrat, sans-serif" font-weight="800" font-size="8.5" letter-spacing="1.6">
+                <textPath href="#nosBottomArc" startOffset="50%" text-anchor="middle">
+                  ★ GARANTÍA ★
+                </textPath>
+              </text>
+            </svg>
+          </div>
+
+          <!-- Tarjeta Flotante Inferior con Retrato de Supervisor -->
+          <div class="mt-4 sm:mt-0 sm:absolute sm:bottom-4 sm:left-4 sm:right-4 bg-[#111318]/95 backdrop-blur-md border border-brand-yellow/40 rounded-2xl p-4 shadow-2xl flex items-center gap-4">
+            <img
+              src="/img/fundador-jose-macaya.webp"
+              alt="José Marcelo Macaya Díaz - Fundador Full Metales MB SPA"
+              width="112"
+              height="112"
+              loading="lazy"
+              class="w-14 h-14 rounded-full object-cover border-2 border-brand-yellow shrink-0"
+            />
+            <div>
+              <h3 class="font-heading font-extrabold text-sm sm:text-base text-white">
+                José Marcelo Macaya Díaz
+              </h3>
+              <p class="text-brand-yellow text-[11px] font-heading font-bold uppercase tracking-wider mt-0.5">
+                FUNDADOR &bull; MAESTRO SOLDADOR
+              </p>
+              <a
+                href="https://www.linkedin.com/in/jose-marcelo-macaya-diaz-580977344/"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="inline-flex items-center gap-1 text-xs text-gray-300 hover:text-brand-yellow mt-1 transition-colors"
+              >
+                <span>Ver LinkedIn</span>
+                <span>&nearr;</span>
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Columna Derecha: Historia + 2 Bloques con Icono (7 cols) -->
+      <div class="lg:col-span-7 space-y-6 lg:pl-6">
+        <p class="text-brand-yellow font-heading font-bold text-xs uppercase tracking-[0.2em]">
+          SOBRE NOSOTROS
+        </p>
+
+        <h2
+          style="font-family: 'Barlow Condensed', Montserrat, sans-serif;"
+          class="font-black uppercase text-4xl sm:text-5xl text-white tracking-tight leading-[1.02]"
+        >
+          UN OFICIO DE TRES DÉCADAS EN CADA ESTRUCTURA
+        </h2>
+
+        <p class="text-gray-300 text-base leading-relaxed">
+          <strong class="text-white">FullMetales MB SPA</strong> nace del esfuerzo y la trayectoria de <strong class="text-white">José Marcelo Macaya Díaz</strong>, maestro soldador con más de 30 años en el rubro metalmecánico. Tras décadas especializándose en montaje de vigas en altura, soportes y estructuras metálicas a medida, fundó su propia empresa familiar bajo un estándar claro: seguridad, puntualidad y trabajo bien hecho a la primera.
+        </p>
+
+        <!-- 2 Columnas con Iconos Dorados -->
+        <div class="pt-6 grid grid-cols-1 sm:grid-cols-2 gap-8 border-t border-white/10">
+          <div class="space-y-2.5">
+            <div class="w-11 h-11 rounded-xl bg-brand-yellow/10 border border-brand-yellow/30 text-brand-yellow flex items-center justify-center">
+              <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" d="M19 21V5a2 2 0 00-2-2H7a2 2 0 00-2 2v16m14 0h2m-2 0h-5m-9 0H3m2 0h5M9 7h1m-1 4h1m4-4h1m-1 4h1m-5 10v-5a1 1 0 011-1h2a1 1 0 011 1v5m-4 0h4" />
+              </svg>
+            </div>
+            <h3 class="font-heading font-extrabold text-white text-base">
+              Trabajo en Terreno y Taller
+            </h3>
+            <p class="text-gray-400 text-xs sm:text-sm leading-relaxed">
+              Equipamiento completo de seguridad y soldadura para montaje estructural en obras de edificación.
+            </p>
+          </div>
+
+          <div class="space-y-2.5">
+            <div class="w-11 h-11 rounded-xl bg-brand-yellow/10 border border-brand-yellow/30 text-brand-yellow flex items-center justify-center">
+              <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" d="M9 12l2 2 4-4M7.835 4.697a3.42 3.42 0 001.946-.806 3.42 3.42 0 014.438 0 3.42 3.42 0 001.946.806 3.42 3.42 0 013.138 3.138 3.42 3.42 0 00.806 1.946 3.42 3.42 0 010 4.438 3.42 3.42 0 00-.806 1.946 3.42 3.42 0 01-3.138 3.138 3.42 3.42 0 00-1.946.806 3.42 3.42 0 01-4.438 0 3.42 3.42 0 00-1.946-.806 3.42 3.42 0 01-3.138-3.138 3.42 3.42 0 00-.806-1.946 3.42 3.42 0 010-4.438 3.42 3.42 0 00.806-1.946 3.42 3.42 0 013.138-3.138z" />
+              </svg>
+            </div>
+            <h3 class="font-heading font-extrabold text-white text-base">
+              Calidad Garantizada
+            </h3>
+            <p class="text-gray-400 text-xs sm:text-sm leading-relaxed">
+              Cumplimiento estricto de planos técnicos, plazos de entrega y resistencia estructural.
+            </p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
