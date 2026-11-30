@@ -25,8 +25,7 @@ Sitio web estático moderno desarrollado con **Astro** y **Tailwind CSS** para *
 │       └── 404.astro         # Página de error 404 personalizada
 ├── astro.config.mjs          # Configuración de Astro y cabeceras de seguridad en servidor local
 ├── postcss.config.cjs        # Configuración de PostCSS para Tailwind CSS
-├── tailwind.config.mjs       # Paleta de colores industrial y tipografías
-└── vercel.json               # Cabeceras de seguridad equivalentes (opcional si se usa Vercel)
+└── tailwind.config.mjs       # Paleta de colores industrial y tipografías
 ```
 
 ## Comandos Locales
